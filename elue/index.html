@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BU-COSC 107 Final Group Assignment - Group 3</title>
+</head>
+<body>
+
+    <header id="top">
+        <h1>BU-COSC 107 Web Development Project (Group 3)</h1>
+        <nav>
+            <p><strong>Quick Navigation (Internal Links):</strong></p>
+            <ul>
+                <li><a href="#ronaldo-section">Cristiano Ronaldo &amp; Football</a></li>
+                <li><a href="#image-section">Offline Image</a></li>
+                <li><a href="#audio-section">Offline Audio</a></li>
+                <li><a href="#video-section">Offline Video</a></li>
+                <li><a href="#group-table">Group Members Table</a></li>
+                <li><a href="#feedback-form">Student Feedback Form</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section id="ronaldo-section">
+            <ul>
+                <li>Cristiano Ronaldo is widely regarded as one of the greatest footballers in history due to his incredible goal-scoring records and relentless work ethic.</li>
+                <li>His dedication to physical fitness and training has allowed him to compete at the highest level of professional football for over two decades.</li>
+                <li>Learning HTML semantic tags helps developers organize web content cleanly so both browsers and users can read it easily.</li>
+                <li>Storing images, audio, and video files inside a local project folder ensures that a webpage loads properly even without an internet connection.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="media-section">
+            <div id="image-section">
+                <img src="ronaldo.jpg" alt="Cristiano Ronaldo celebrating a goal" width="350">
+            </div>
+            <br>
+            <div id="audio-section">
+                <audio controls>
+                    <source src="stadium-cried.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <br>
+            <div id="video-section">
+                <video width="400" controls>
+                    <source src="match-highlight.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="group-table">
+            <h2>3. Group 3 Members List</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>S/N</th>
+                        <th>Name</th>
+                        <th>Matric Number</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Edoho Francesca Acacia Akamba</td>
+                        <td>26/0293</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Edozie Chimbuchukwu Manuel Shiloh</td>
+                        <td>26/2422</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Ehizojie Isaac Osemudianme</td>
+                        <td>26/1688</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Ekwem Ugochukwu Fortune</td>
+                        <td>26/2041</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Elue Chukwudalu Caleb</td>
+                        <td>26/0586</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Emida Oluwapemisire Uthman</td>
+                        <td>26/0427</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Emmanuel Ukedonojo Godsfavour</td>
+                        <td>26/0047</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Emperor Miracle Ashe</td>
+                        <td>26/1314</td>
+                        <td>Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Enemokwu Daniel Chukwubuikem</td>
+                        <td>26/0234</td>
+                        <td>Computer Science</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="feedback-form">
+            <h2>4. Student Feedback Form</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </p>
+
+                <p>
+                    <label for="matric">Matric Number:</label><br>
+                    <input type="text" id="matric" name="matric" placeholder="e.g. 26/0293" required>
+                </p>
+
+                <p>
+                    <label for="fav-topic">Favorite Course Topic:</label><br>
+                    <select id="fav-topic" name="fav-topic">
+                        <option value="media">Audio &amp; Video Elements</option>
+                        <option value="links">Internal Linking</option>
+                        <option value="tables">HTML Tables</option>
+                        <option value="forms">HTML Forms</option>
+                        <option value="semantics">Semantic Tags</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="comments">Additional Comments:</label><br>
+                    <textarea id="comments" name="comments" rows="4" cols="35" placeholder="Write your feedback here..."></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit Form</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 BU-COSC 107 Group 3 Project &bull; All Rights Reserved &reg;</p>
+        <p>Less than symbol entity: &lt; | Greater than symbol entity: &gt; | Ampersand entity: &amp;</p>
+        <p><a href="#top">&uarr; Back to Top</a></p>
+    </footer>
+
+</body>
+</html>
